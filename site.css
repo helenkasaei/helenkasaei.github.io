@@ -318,3 +318,11 @@ footer.site-footer a { color:var(--slate); }
   .workflow-steps li,.workflow-steps li:first-child { min-height:0; margin:0 0 12px; padding:0 0 0 39px; border-left:0; }
   .workflow-number { position:absolute; top:0; left:0; }
 }
+
+/* Languages */
+.language-line { margin:10px 0; color:var(--slate); font-size:.92rem; }
+.language-line strong { color:var(--blue); font-weight:600; }
+.languages-strip { display:flex; align-items:center; gap:10px 18px; flex-wrap:wrap; margin:5px 0 20px; padding:11px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.languages-strip h2 { margin:0; color:var(--blue); font-size:.96rem; font-weight:600; }
+.languages-strip p { margin:0; color:var(--ink); font-size:.92rem; }
+.language-level { color:var(--slate); font-size:.84rem; }

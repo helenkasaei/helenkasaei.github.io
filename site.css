@@ -6,7 +6,7 @@
   --slate:#6E6A5F;
   --line:#DEDACD;
   --soft:#F5F3EC;
-  --serif:Georgia,"Times New Roman",Times,serif;
+  --font-sans:Inter,"Segoe UI",system-ui,Arial,sans-serif;
 }
 html[data-theme="dark"] {
   --ink:#EAE8E1;
@@ -23,7 +23,7 @@ body {
   margin:0;
   background:var(--paper);
   color:var(--ink);
-  font-family:var(--serif);
+  font-family:var(--font-sans);
   font-size:16px;
   line-height:1.6;
   transition:background .2s ease,color .2s ease;
